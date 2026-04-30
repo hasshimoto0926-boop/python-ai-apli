@@ -21,6 +21,7 @@ st.markdown("""
     .stTextArea textarea { font-size: 15px; }
     .result-box {
         background: #f8f9fa;
+        color: #1a1a2e;
         border-left: 4px solid #4f8bf9;
         padding: 16px;
         border-radius: 4px;
